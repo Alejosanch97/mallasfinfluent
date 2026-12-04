@@ -1,6 +1,6 @@
 # Mallas curriculares · Financial Skills (FinFluent) · 6° a 11°
 
-Mallas curriculares de Financial Skills del Instituto Pedagógico para el Desarrollo Integral CREAR, construidas a partir de la plataforma FinFluent. Cada malla es bilingüe (botón Español / English) y sigue el formato institucional: marco común, cuatro periodos, proyecto de investigación, ODS, desempeños, plan de aula y ruta de clases.
+Mallas curriculares de Financial Skills del Colegio Bilingüe Integral CREAR, construidas a partir de la plataforma FinFluent. Cada malla es bilingüe (botón Español / English) y sigue el formato institucional: marco común, cuatro periodos, proyecto de investigación, ODS, desempeños, plan de aula y ruta de clases.
 
 | Archivo | Grado | Nivel de inglés |
 |---|---|---|
