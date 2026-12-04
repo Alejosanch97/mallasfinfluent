@@ -1,16 +1,80 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="icon" href="/4geeks.ico" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hello Rigo</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mallas Financial Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal school document hub for parents, teachers and partner schools
+   IDEA the six curriculum maps as one rising staircase from 6th to 11th
+   PICTURE six blocks that climb with the English level, each one a door to its malla
+   COLOUR white ground, FinFluent dark green ink, lime accent, one colour per grade
+   TYPE Archivo headings, Source Sans 3 text
+   LAYOUT header, staircase full width, short guide, footer */
+:root{color-scheme:light;--bg:#fff;--ink:#16281f;--mute:#4d5e55;--line:#dfe6e0;--panel:#f3f7ef;--lime:#d4f36b;--disp:'Archivo',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html[data-lang=es] .L-en,html[data-lang=en] .L-es,html:not([data-lang]) .L-es{display:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);line-height:1.08;letter-spacing:-.01em;margin:0}
+.band{padding:clamp(26px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{border-top:8px solid var(--lime);box-shadow:inset 0 3px 0 var(--bg),inset 0 8px 0 var(--ink);padding-top:clamp(30px,4vw,52px)}
+.idrow{display:flex;gap:18px 32px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.inst b{display:block;font:800 clamp(17px,2.2vw,22px)/1.15 var(--disp)}.inst span{color:var(--mute);font-size:15px}
+.hr{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ff{display:flex;align-items:center;gap:10px;background:#16281f;padding:8px 18px 8px 8px;border-radius:12px}.ffi{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:#24392d}.ffi svg{width:26px;height:26px}.ffw{font:800 26px/1 var(--disp);color:#fff;letter-spacing:-.02em}.ffw b{color:var(--lime)}
+.lsw{display:flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px;gap:2px}.lsw button{font:700 14px var(--disp);border:0;background:none;color:var(--ink);padding:0 16px;min-height:38px;border-radius:999px;cursor:pointer}.lsw button[aria-pressed=true]{background:var(--ink);color:var(--lime)}.lsw button:focus-visible{outline:2px solid #e5674f;outline-offset:2px}
+h1{font-size:clamp(34px,5vw,54px);margin:28px 0 10px;text-wrap:balance;max-width:20ch}
+.sub{font-size:18px;color:var(--mute);max-width:72ch;margin:0 0 26px}
+.stairs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;height:600px;align-items:end}
+.gc{height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;color:#fff}
+.gb{height:var(--h);overflow:hidden;background:var(--c);border-radius:8px 8px 0 0;padding:16px 14px;display:flex;flex-direction:column;gap:10px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.18);transition:transform .2s}
+.gc:hover .gb{transform:translateY(-6px)}.gc:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.gn{font:800 clamp(34px,4vw,48px)/1 var(--disp)}.gt b{display:block;font:800 18px/1.15 var(--disp);margin-top:4px}.gt small{display:block;font-size:14px;line-height:1.3;opacity:.92;margin-top:4px}
+.gb ol{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:14px;line-height:1.25}.gb li{display:flex;gap:6px}.gb li i{font:800 12px/18px var(--disp);font-style:normal;min-width:18px;height:18px;text-align:center;border-radius:50%;background:rgba(255,255,255,.22);flex:none}
+.gf{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:6px;flex-wrap:wrap}.lv{font:800 15px var(--disp);background:var(--lime);color:#16281f;padding:3px 8px;border-radius:4px;white-space:nowrap}.go{font:700 14px var(--disp)}
+@media(max-width:1000px){.stairs{grid-template-columns:repeat(3,minmax(0,1fr));height:auto;align-items:stretch}.gc{height:auto}.gb{height:auto;min-height:300px}}
+@media(max-width:560px){.stairs{grid-template-columns:minmax(0,1fr)}.gb{min-height:0}}
+</style>
+<header class="band top"><div class="wrap">
+<div class="idrow"><div class="inst"><b>Instituto Pedagógico para el Desarrollo Integral CREAR</b><span><span class="L-en">Curriculum maps · Financial Skills</span><span class="L-es">Mallas curriculares · Financial Skills</span></span></div>
+<div class="hr"><div class="ff" aria-label="FinFluent"><span class="ffi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5 9 10.5l4 4 7.5-7.5M15 7h5.5v5.5" fill="none" stroke="#d4f36b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ffw">Fin<b>Fluent</b></span></div>
+<span class="lsw" role="group" aria-label="Idioma / Language"><button type="button" data-set="es">Español</button><button type="button" data-set="en">English</button></span></div></div>
+<h1><span class="L-en">Financial Skills curriculum maps · 6th to 11th grade</span><span class="L-es">Mallas curriculares Financial Skills · de 6° a 11°</span></h1>
+<p class="sub"><span class="L-en">Six years of financial education in English with the CLIL methodology. Each grade climbs one step in finance and in English, from A1 in sixth grade to B2 in eleventh grade, with games, simulations, maker projects and the four language skills in every class. Choose a grade to open its complete map: framework, four terms, projects, SDGs and the class route on FinFluent.</span><span class="L-es">Seis años de educación financiera en inglés con metodología CLIL. Cada grado sube un escalón en finanzas y en inglés, del A1 en sexto al B2 en once, con juegos, simulaciones, proyectos maker y las cuatro habilidades del idioma en cada clase. Elige un grado para abrir su malla completa: marco común, cuatro periodos, proyectos, ODS y la ruta de clases en FinFluent.</span></p>
+<nav class="stairs" aria-label="Grados / Grades"><a class="gc" href="sexto.html" style="--c:#d4583f"><div class="gb" style="--h:62%"><div class="gt"><span class="gn">6°</span><b><span class="L-en">Sixth</span><span class="L-es">Sexto</span></b><small><span class="L-en">How money works</span><span class="L-es">Cómo funciona el dinero</span></small></div><ol><li><i>1</i><span class="L-en">From Barter to Money</span><span class="L-es">Del trueque al dinero</span></li><li><i>2</i><span class="L-en">My First Financial Plan</span><span class="L-es">Mi primer plan financiero</span></li><li><i>3</i><span class="L-en">Young Entrepreneurs Fair</span><span class="L-es">Feria de Jóvenes Emprendedores</span></li><li><i>4</i><span class="L-en">CREAR Global Market Challenge</span><span class="L-es">Reto Mercado Global CREAR</span></li></ol><div class="gf"><span class="lv">A1 → A2</span><span class="go"><span class="L-en">Open</span><span class="L-es">Abrir</span> →</span></div></div></a><a class="gc" href="septimo.html" style="--c:#2f7a4f"><div class="gb" style="--h:70%"><div class="gt"><span class="gn">7°</span><b><span class="L-en">Seventh</span><span class="L-es">Séptimo</span></b><small><span class="L-en">Prices, banks, plans and investing</span><span class="L-es">Precios, bancos, planes e inversión</span></small></div><ol><li><i>1</i><span class="L-en">Market Detectives</span><span class="L-es">Detectives del mercado</span></li><li><i>2</i><span class="L-en">Young Financial Advisors</span><span class="L-es">Jóvenes asesores financieros</span></li><li><i>3</i><span class="L-en">My Personal Financial Plan</span><span class="L-es">Mi plan financiero personal</span></li><li><i>4</i><span class="L-en">Future Me</span><span class="L-es">Mi yo del futuro</span></li></ol><div class="gf"><span class="lv">A2 → A2+</span><span class="go"><span class="L-en">Open</span><span class="L-es">Abrir</span> →</span></div></div></a><a class="gc" href="octavo.html" style="--c:#c47309"><div class="gb" style="--h:77%"><div class="gt"><span class="gn">8°</span><b><span class="L-en">Eighth</span><span class="L-es">Octavo</span></b><small><span class="L-en">Budget, saving, banking and a digital startup</span><span class="L-es">Presupuesto, ahorro, banca y una startup digital</span></small></div><ol><li><i>1</i><span class="L-en">The Money Blueprint</span><span class="L-es">El plano de mi dinero</span></li><li><i>2</i><span class="L-en">My Savings Portfolio</span><span class="L-es">Mi portafolio de ahorro</span></li><li><i>3</i><span class="L-en">Smart with Banks</span><span class="L-es">Inteligentes con los bancos</span></li><li><i>4</i><span class="L-en">CREAR Startup Studio</span><span class="L-es">CREAR Startup Studio</span></li></ol><div class="gf"><span class="lv">A2+ → B1</span><span class="go"><span class="L-en">Open</span><span class="L-es">Abrir</span> →</span></div></div></a><a class="gc" href="noveno.html" style="--c:#7a3b69"><div class="gb" style="--h:85%"><div class="gt"><span class="gn">9°</span><b><span class="L-en">Ninth</span><span class="L-es">Noveno</span></b><small><span class="L-en">One story: the Financial District</span><span class="L-es">Una historia: el Distrito Financiero</span></small></div><ol><li><i>1</i><span class="L-en">The Financial District</span><span class="L-es">El Distrito Financiero</span></li><li><i>2</i><span class="L-en">The Product Lab</span><span class="L-es">El laboratorio de productos</span></li><li><i>3</i><span class="L-en">Startup District</span><span class="L-es">Startup District</span></li><li><i>4</i><span class="L-en">Global Impact</span><span class="L-es">Impacto global</span></li></ol><div class="gf"><span class="lv">B1 → B1+</span><span class="go"><span class="L-en">Open</span><span class="L-es">Abrir</span> →</span></div></div></a><a class="gc" href="decimo.html" style="--c:#0f6b70"><div class="gb" style="--h:92%"><div class="gt"><span class="gn">10°</span><b><span class="L-en">Tenth</span><span class="L-es">Décimo</span></b><small><span class="L-en">Financial math, global investing and Future Me</span><span class="L-es">Matemática financiera, inversión global y Future Me</span></small></div><ol><li><i>1</i><span class="L-en">From Zero</span><span class="L-es">Desde cero</span></li><li><i>2</i><span class="L-en">Money Math Lab</span><span class="L-es">Laboratorio de matemática del dinero</span></li><li><i>3</i><span class="L-en">Global Investor</span><span class="L-es">Inversionista global</span></li><li><i>4</i><span class="L-en">Future Me</span><span class="L-es">Mi yo del futuro</span></li></ol><div class="gf"><span class="lv">B1+ → B2</span><span class="go"><span class="L-en">Open</span><span class="L-es">Abrir</span> →</span></div></div></a><a class="gc" href="once.html" style="--c:#16281f"><div class="gb" style="--h:100%"><div class="gt"><span class="gn">11°</span><b><span class="L-en">Eleventh</span><span class="L-es">Once</span></b><small><span class="L-en">The Founder Year</span><span class="L-es">El Founder Year</span></small></div><ol><li><i>1</i><span class="L-en">Startup Studio</span><span class="L-es">Startup Studio</span></li><li><i>2</i><span class="L-en">Shark Tank</span><span class="L-es">Shark Tank</span></li><li><i>3</i><span class="L-en">Investor Lab 18+</span><span class="L-es">Investor Lab 18+</span></li><li><i>4</i><span class="L-en">Game Zone &amp; Graduation</span><span class="L-es">Zona de juegos y grado</span></li></ol><div class="gf"><span class="lv">B2</span><span class="go"><span class="L-en">Open</span><span class="L-es">Abrir</span> →</span></div></div></a></nav>
+</div></header>
+<style>
+.guide{background:var(--panel)}
+.gg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:18px}
+.gg div{background:#fff;border-radius:8px;padding:16px 18px;border-top:4px solid var(--ink)}.gg b{display:block;font:700 17px/1.25 var(--disp);margin-bottom:4px}
+.guide h2{font-size:clamp(26px,3.4vw,36px)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pills span{color:#fff;font:700 15px var(--disp);padding:8px 12px;border-radius:6px}
+footer{border-top:8px solid var(--ink);font-size:15px;color:var(--mute)}
+</style>
+<section class="band guide"><div class="wrap">
+<h2><span class="L-en">What each curriculum map contains</span><span class="L-es">Qué contiene cada malla</span></h2>
+<div class="gg">
+<div><b><span class="L-en">Common framework</span><span class="L-es">Marco común</span></b><span class="L-en">CLIL and CEFR bilingual integration, the 8-step Learning Way, standards, DBA, descriptors and learning environment.</span><span class="L-es">Integración bilingüe CLIL y MCER, los 8 pasos del Learning Way, estándares, DBA, descriptores y ambiente de aprendizaje.</span></div>
+<div><b><span class="L-en">Four terms</span><span class="L-es">Cuatro periodos</span></b><span class="L-en">Aim per term, performance goals (Saber–Conocer, Hacer, Ser), challenge, SDGs and English level.</span><span class="L-es">Objetivo del periodo, desempeños (Saber–Conocer, Hacer, Ser), reto, ODS y nivel de inglés.</span></div>
+<div><b><span class="L-en">Research project</span><span class="L-es">Proyecto de investigación</span></b><span class="L-en">Guiding question, research, maker challenge, learning log, final product and expected outcomes.</span><span class="L-es">Pregunta orientadora, investigación, reto maker, diario de aprendizaje, producto final y resultados esperados.</span></div>
+<div><b><span class="L-en">Class route on FinFluent</span><span class="L-es">Ruta de clases en FinFluent</span></b><span class="L-en">Every class with its readings, videos, games and project pieces, and the English skills it works on.</span><span class="L-es">Cada clase con sus lecturas, videos, juegos y piezas del proyecto, y las habilidades del inglés que trabaja.</span></div>
+</div>
+<div class="pills"><span style="background:#2f7a4f"><span class="L-en">Money Management</span><span class="L-es">Manejo del Dinero</span></span><span style="background:#c47309"><span class="L-en">Entrepreneurship</span><span class="L-es">Emprendimiento</span></span><span style="background:#d4583f"><span class="L-en">Financial Wellbeing</span><span class="L-es">Bienestar Financiero</span></span><span style="background:#7a3b69"><span class="L-en">Digital Economy</span><span class="L-es">Economía Digital</span></span><span style="background:#16281f"><span class="L-en">Global Citizenship</span><span class="L-es">Ciudadanía Global</span></span></div>
+</div></section>
+<footer class="band"><div class="wrap"><span class="L-en">Instituto Pedagógico para el Desarrollo Integral CREAR · Financial Skills · FinFluent platform (finfluentedu.com)</span><span class="L-es">Instituto Pedagógico para el Desarrollo Integral CREAR · Financial Skills · Plataforma FinFluent (finfluentedu.com)</span></div></footer>
+<script>{
+const root=document.documentElement;
+function setLang(l){root.dataset.lang=l;root.lang=l;for(const b of document.querySelectorAll('.lsw button'))b.setAttribute('aria-pressed',String(b.dataset.set===l));try{localStorage.setItem('mallas-lang',l)}catch(e){}}
+let s=null;try{s=localStorage.getItem('mallas-lang')}catch(e){}
+setLang(s==='es'||s==='en'?s:'es');
+document.addEventListener('click',e=>{const b=e.target.closest('.lsw button');if(b)setLang(b.dataset.set)});
+}</script>
+</body>
 </html>
